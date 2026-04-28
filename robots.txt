@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ridexrentals.vercel.app/sitemap.xml
+Sitemap: https://site-seo-eight.vercel.app/sitemap.xml
 
 # Disallow crawling of internal pages
 Disallow: /admin/
